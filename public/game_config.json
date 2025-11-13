@@ -1,0 +1,12 @@
+{
+  "title": "Arcade Template",
+  "backgroundColor": "#1d1d1d",
+  "playerSpeed": 250,
+  "enemyCount": 5,
+  "enemySpeed": 120,
+  "spritePaths": {
+    "player": "https://labs.phaser.io/assets/sprites/phaser-dude.png",
+    "enemy": "https://labs.phaser.io/assets/sprites/ufo.png",
+    "background": "https://labs.phaser.io/assets/skies/space3.png"
+  }
+}
